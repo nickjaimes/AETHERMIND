@@ -441,3 +441,11 @@ If you use AETHERMIND in your research, please cite:
 https://api.star-history.com/svg?repos=safewayguardian/AETHERMIND&type=Date
 
 </div>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. AETHERMIND: The Quantum-Biological Language Model`
+2. `2. COMPREHENSIVE WHITEPAPER`
+3. `3. COMPLETE PROJECT PACKAGE`
